@@ -1,0 +1,12 @@
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\bin\Debug\net8.0\BusParkLib.deps.json
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\bin\Debug\net8.0\BusParkLib.dll
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\bin\Debug\net8.0\BusParkLib.pdb
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.AssemblyInfoInputs.cache
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.AssemblyInfo.cs
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.dll
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\refint\BusParkLib.dll
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.pdb
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\ref\BusParkLib.dll
+C:\Users\Alexa\Desktop\папки\Универ\Технологии программирования\BusParkLib\obj\Debug\net8.0\BusParkLib.csproj.AssemblyReference.cache
